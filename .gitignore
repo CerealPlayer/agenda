@@ -1,0 +1,13 @@
+node_modules/
+build/
+.react-router/
+.env
+.env.local
+*.local
+dist/
+coverage/
+.DS_Store
+Thumbs.db
+supabase/.temp/
+cypress/videos/
+cypress/screenshots/
